@@ -285,47 +285,57 @@ sua operação.
 
 ### Protótipos
 <h4>Tela principal</h4>
-SSiisstteemmaa ddee EEmmiissssããoo ddee PPaassssaaggeennss Saldo Atual
-R$ 2,00 Valor Inserir Emitir Troco
-2 Projeto Orientado a Objetos
-2.1 Diagrama de Classes Principal
-2.2 Diagrama de Classes de interação
-2.3 Diagrama de Seqüência – Inserir dinheiro
-2.4 Diagrama de Seqüência – Solicitar bilhete
-2.5 Diagrama de Seqüência – Solicitar troco
+
+## Projeto Orientado a Objetos
+### Diagrama de Classes Principal
+
+### Diagrama de Classes de interação
+
+### Diagrama de Seqüência – Inserir dinheiro
+
+### Diagrama de Seqüência – Solicitar bilhete
+
+### Diagrama de Seqüência – Solicitar troco
+
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos
 de uso.
-3 Inspeção
-Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e
-apresente onde foram encontrados. Classifique os defeitos por categoria (veja tabela
-abaixo) e quanto à severidade (baixa/média/alta).
-Tabela 1. Defeitos de requisitos [Shull 1998].
-Tipos de Defeito Descrição
-Omissão Deve-se à omissão ou negligência de alguma informação necessária ao
-desenvolvimento do software.
-Ambiguidade Ocorre quando uma determinada informação não é bem definida,
-permitindo assim uma interpretação subjetiva, que pode levar a múltiplas
-interpretações.
-Fato incorreto Informações dos artefatos do sistema que são contraditórias com o
-conhecimento que se tem do domínio da aplicação.
-Inconsistência Ocorre quando duas ou mais informações são contraditórias entre si.
-Informação estranha Informação desnecessária incluída nos requisitos do software que esta
-sendo desenvolvido
-Tabela 2. Defeitos de código [Jones 2009].
-Tipos de Defeito Descrição
-Comissão Ocorre quando existe algum segmento de código que foi implementado
-incorretamente, i.e., cuja implementação é diferente do que foi
-especificado.
-Inicialização Ocorre quando se tenta acessar uma variável que não foi inicializada.
-Computação Similar ao defeito de comissão; ocorre quando um valor é definido
-erroneamente para uma variável.
-Desempenho Algumas rotinas executam comandos ou laços (loops) desnecessários.
-Controle Ocorre quando um comando de desvio condicional é usado de forma
-incorreta.
-Excesso Existem trechos de código irrelevantes e desnecessários.
-Dados Ocorre quando uma estrutura de dados é manipulada de forma incorreta
-(por exemplo, quando se tenta acessar um índice inexistente de um
-vetor/matriz).
+
+## Inspeção
+Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e apresente onde foram encontrados. Classifique os defeitos por categoria (veja tabela abaixo) e quanto à severidade (baixa/média/alta).
+
+### Tabela 1. Defeitos de requisitos [Shull 1998].
+<table>
+<tr>
+<th>Tipos de Defeito</th>
+<th>Descrição</th>
+</tr>
+<tr>
+<td>Omissão</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>
+
+
 4 Referências
 Pötter, H.; Schots, M. , 2011. InspectorX: Um Jogo para o Aprendizado em Inspeção de
 Software. Anais do FEES11 - Fórum de Educação em Engenharia de Software, São Paulo-SP,
