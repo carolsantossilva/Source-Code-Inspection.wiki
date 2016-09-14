@@ -1,4 +1,4 @@
-![Titulo do documento](Source-Code-Inspection/IMG/Titulo.png)
+![Titulo do documento](https://github.com/anacarolinasantos/Source-Code-Inspection/blob/ae41d101e0ee549b100d2e6392cb6a4c23c54274/IMG/Titulo.png)
 <br>
 1. [Engenharia de Requisitos](#engenharia-de-requisitos)
 2. [Projeto Orientado a Objeto](#projeto-orientado-a-objetos)
@@ -25,6 +25,7 @@ sua operação.
 </table>
 
 ### Diagrama dos Casos de Uso
+![Diagrama de Caso de Uso](https://github.com/anacarolinasantos/Source-Code-Inspection/blob/ae41d101e0ee549b100d2e6392cb6a4c23c54274/IMG/Caso-de-Uso.png)
 
 ### Especificação dos Casos de Uso
 <h4>CSU01 – Inserir dinheiro</h4>
@@ -287,17 +288,23 @@ sua operação.
 
 ### Protótipos
 <h4>Tela principal</h4>
+![Tela Principal](https://github.com/anacarolinasantos/Source-Code-Inspection/blob/ae41d101e0ee549b100d2e6392cb6a4c23c54274/IMG/Tela-principal.png)
 
 ## Projeto Orientado a Objetos
 ### Diagrama de Classes Principal
+![Diagrama de Classes Principal](https://github.com/anacarolinasantos/Source-Code-Inspection/blob/ae41d101e0ee549b100d2e6392cb6a4c23c54274/IMG/Classe-Principal.png)
 
 ### Diagrama de Classes de interação
+![Diagrama de Classes de interação](https://github.com/anacarolinasantos/Source-Code-Inspection/blob/ae41d101e0ee549b100d2e6392cb6a4c23c54274/IMG/Classe-Interacao.png)
 
 ### Diagrama de Seqüência – Inserir dinheiro
+![Diagrama de Seqüência – Inserir dinheiro](https://github.com/anacarolinasantos/Source-Code-Inspection/blob/ae41d101e0ee549b100d2e6392cb6a4c23c54274/IMG/Sequencia-Inserir.png)
 
 ### Diagrama de Seqüência – Solicitar bilhete
+![Diagrama de Seqüência – Solicitar bilhete](https://github.com/anacarolinasantos/Source-Code-Inspection/blob/ae41d101e0ee549b100d2e6392cb6a4c23c54274/IMG/Sequencia-Solicitar.png)
 
 ### Diagrama de Seqüência – Solicitar troco
+![Diagrama de Seqüência – Solicitar troco](https://github.com/anacarolinasantos/Source-Code-Inspection/blob/ae41d101e0ee549b100d2e6392cb6a4c23c54274/IMG/Sequencia-Troco.png)
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos
 de uso.
