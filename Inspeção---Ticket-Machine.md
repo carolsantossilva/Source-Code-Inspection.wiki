@@ -1,11 +1,11 @@
-# 1 Engenharia de Requisitos
+## Engenharia de Requisitos
 
 As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem
 um bilhete quando um cliente insere a quantia correta para pagar a passagem. As
 máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda
 sua operação.
 
-## 1.1 Catálogo dos Atores
+### Catálogo dos Atores
 <table>
 <tr>
 <th>Ator</th>
@@ -17,9 +17,9 @@ sua operação.
 </tr>
 </table>
 
-## 1.2 Diagrama dos Casos de Uso
-## 1.3 Especificação dos Casos de Uso
-## 1.3.1 CSU01 – Inserir dinheiro
+### Diagrama dos Casos de Uso
+### Especificação dos Casos de Uso
+<h4>CSU01 – Inserir dinheiro</h4>
 Identificador CSU01
 Nome Inserir dinheiro
 Atores Cliente
