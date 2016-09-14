@@ -1,7 +1,7 @@
 1. [Engenharia de Requisitos](#engenharia-de-requisitos)
-2. [Projeto Orientado a Objeto]
-3. [Inspeção]
-4. [Referências]
+2. [Projeto Orientado a Objeto](#projeto-orientado-a-objetos)
+3. [Inspeção](#inspe%C3%A7%C3%A3o)
+4. [Referências](#refer%C3%AAncias)
 
 ## Engenharia de Requisitos
 
@@ -311,32 +311,63 @@ Crie um relatório com o resultado da inspeção deste documento. Liste os defei
 </tr>
 <tr>
 <td>Omissão</td>
-<td></td>
+<td>Deve-se à omissão ou negligência de alguma informação necessária ao desenvolvimento do software.</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
+<td>Ambiguidade</td>
+<td>Ocorre quando uma determinada informação não é bem definida, permitindo assim uma interpretação subjetiva, que pode levar a múltiplas interpretações.</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
+<td>Fato incorreto</td>
+<td>Informações dos artefatos do sistema que são contraditórias com o conhecimento que se tem do domínio da aplicação.</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
+<td>Inconsistência</td>
+<td>Ocorre quando duas ou mais informações são contraditórias entre si.</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
+<td>Informação estranha</td>
+<td>Informação desnecessária incluída nos requisitos do software que esta sendo desenvolvido.</td>
 </tr>
 </table>
 
+### Tabela 2. Defeitos de código [Jones 2009].
+<table>
+<tr>
+<th>Tipos de Defeito</th>
+<th>Descrição</th>
+</tr>
+<tr>
+<td>Comissão</td>
+<td>Ocorre quando existe algum segmento de código que foi implementado incorretamente, i.e., cuja implementação é diferente do que foi especificado.</td>
+</tr>
+<tr>
+<td>Inicialização</td>
+<td>Ocorre quando se tenta acessar uma variável que não foi inicializada.</td>
+</tr>
+<tr>
+<td>Computação</td>
+<td>Similar ao defeito de comissão; ocorre quando um valor é definido erroneamente para uma variável.</td>
+</tr>
+<tr>
+<td>Desempenho</td>
+<td>Algumas rotinas executam comandos ou laços (loops) desnecessários.</td>
+</tr>
+<tr>
+<td>Controle</td>
+<td>Ocorre quando um comando de desvio condicional é usado de forma incorreta.</td>
+</tr>
+<tr>
+<td>Excesso</td>
+<td>Existem trechos de código irrelevantes e desnecessários.</td>
+</tr>
+<tr>
+<td>Dados</td>
+<td>Ocorre quando uma estrutura de dados é manipulada de forma incorreta (por exemplo, quando se tenta acessar um índice inexistente de um vetor/matriz).</td>
+</tr>
+</table>
 
-4 Referências
+## Referências
 Pötter, H.; Schots, M. , 2011. InspectorX: Um Jogo para o Aprendizado em Inspeção de
 Software. Anais do FEES11 - Fórum de Educação em Engenharia de Software, São Paulo-SP,
 Brasil.
