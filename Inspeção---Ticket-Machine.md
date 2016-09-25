@@ -53,7 +53,7 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 </tr>
 <tr>
 <td><b>Pré-condições</b></td>
-<td>N/D</td>
+<td>É exibida a mensagem do valor do ticket e que não é possível devolver troco em moedas.</td>
 </tr>
 <tr>
 <td><b>Pós-condição</b></td>
